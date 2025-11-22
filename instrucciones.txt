@@ -1,0 +1,8 @@
+1 Crear ambiente con  3.12.4
+    conda create -n chatbotbasico python=3.12.4
+2 activar
+    conda activate chatbotbasico
+3 instalar paquetes
+    pip install -r requirements.txt
+4 ejecutar streamlit
+    streamlit run chatbot_frontend.py

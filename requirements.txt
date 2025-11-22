@@ -1,0 +1,7 @@
+boto3==1.37.11
+langchain==0.3.0
+langchain-aws==0.2.18
+streamlit==1.43.1
+transformers
+PyYAML
+langchain-aws
